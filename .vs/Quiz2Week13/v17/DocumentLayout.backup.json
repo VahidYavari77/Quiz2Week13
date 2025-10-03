@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\services\\bankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\services\\bankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\interface\\ibankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\interface\\ibankingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\entities\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\entities\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\infrastructure\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\interface\\icardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\interface\\icardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\interface\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\interface\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\localstorage\\inmemorydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\localstorage\\inmemorydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\repositories\\cardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\repositories\\cardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|c:\\users\\vahid\\source\\repos\\quiz2week13\\quiz2week13\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EDC53AF-EBE9-49F3-AEFB-A1CD932AFC55}|Quiz2Week13\\Quiz2Week13.csproj|solutionrelative:quiz2week13\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Interface\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\ITransactionRepository.cs",
+              "RelativeToolTip": "Quiz2Week13\\Interface\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:13:31.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBankingService.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\IBankingService.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Interface\\IBankingService.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\IBankingService.cs",
+              "RelativeToolTip": "Quiz2Week13\\Interface\\IBankingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:13:35.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "Quiz2Week13\\Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:09:49.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Entities\\Transaction.cs",
+              "RelativeToolTip": "Quiz2Week13\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:07:05.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Card.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Entities\\Card.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Entities\\Card.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Entities\\Card.cs",
+              "RelativeToolTip": "Quiz2Week13\\Entities\\Card.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwBEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:07:03.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Program.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Program.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Program.cs",
+              "RelativeToolTip": "Quiz2Week13\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T05:16:50.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ICardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\ICardRepository.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Interface\\ICardRepository.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Interface\\ICardRepository.cs",
+              "RelativeToolTip": "Quiz2Week13\\Interface\\ICardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:20:33.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankingService.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Services\\BankingService.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Services\\BankingService.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Services\\BankingService.cs",
+              "RelativeToolTip": "Quiz2Week13\\Services\\BankingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:05:00.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Repositories\\CardRepository.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Repositories\\CardRepository.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Repositories\\CardRepository.cs",
+              "RelativeToolTip": "Quiz2Week13\\Repositories\\CardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:08:30.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InMemoryDb.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\LocalStorage\\InMemoryDb.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\LocalStorage\\InMemoryDb.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\LocalStorage\\InMemoryDb.cs",
+              "RelativeToolTip": "Quiz2Week13\\LocalStorage\\InMemoryDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:45:27.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Quiz2Week13\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\VAHID\\source\\repos\\Quiz2Week13\\Quiz2Week13\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Quiz2Week13\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:08:27.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
